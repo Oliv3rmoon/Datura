@@ -171,10 +171,6 @@ Copyright © 2026 BlackBearReloaded. Licensed under GPL-3.0-or-later; see [LICEN
 > [!IMPORTANT]
 > This is an independent homebrew project, not an official Sony, Moonlight or Sunshine product. It requires a compatible homebrew-enabled console and includes no exploits, proprietary Sony SDK, firmware, keys or game assets. Use at your own risk and only with hardware and content you are entitled to use.
 
-## AI assistance
-
-This project was developed with AI assistance from OpenAI and/or Anthropic tools.
-
 ## Help it grow
 
 Like Datura? **[Star it](https://github.com/Oliv3rmoon/Datura)** and **[join nightly on Discord](https://discord.gg/pSqgRU3YP9)**.
